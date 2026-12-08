@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f6f1e8">
+<title>PetTideology Creator Hub</title>
+<style>
+:root{--ink:#243b32;--muted:#65766b;--cream:#f6f1e8;--paper:#fffdf8;--sage:#dce8d9;--green:#355b48;--lime:#d5e5a5;--coral:#ef9b7d;--line:#d9dfd3;--shadow:0 16px 45px #263d3012}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font-family:ui-rounded,"Avenir Next",Avenir,system-ui,-apple-system,sans-serif;line-height:1.55}
+a{color:inherit}button{font:inherit}.shell{max-width:1160px;margin:auto;padding:0 24px}.topbar{position:sticky;top:0;z-index:10;background:#f6f1e8ed;backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}.nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{display:flex;align-items:center;gap:11px;text-decoration:none;font-weight:900;letter-spacing:-.04em;font-size:19px}.brandmark{width:39px;height:39px;border-radius:14px;background:var(--green);display:grid;place-items:center;color:#fff;font-size:22px}.navlinks{display:flex;gap:6px;align-items:center}.navlinks button{border:0;background:transparent;color:var(--muted);padding:10px 13px;border-radius:999px;cursor:pointer;font-weight:750}.navlinks button.active,.navlinks button:hover{background:var(--sage);color:var(--green)}.menu{display:none;border:1px solid var(--line);background:var(--paper);padding:9px 13px;border-radius:12px;color:var(--green)}
+main{padding:38px 0 70px}.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:12px;letter-spacing:.14em;text-transform:uppercase;font-weight:900;color:var(--green)}.eyebrow:before{content:"";width:22px;height:2px;background:var(--coral)}h1,h2,h3,p{margin-top:0}h1{font-size:clamp(44px,7vw,78px);line-height:.98;letter-spacing:-.065em;margin:18px 0 20px;max-width:700px}h2{font-size:clamp(30px,4vw,45px);letter-spacing:-.05em;line-height:1.05;margin:10px 0 14px}h3{font-size:21px;letter-spacing:-.03em;margin-bottom:8px}.lead{font-size:19px;color:var(--muted);max-width:600px}.hero{display:grid;grid-template-columns:1.05fr .95fr;gap:34px;align-items:center;padding:30px 0 46px}.heroart{position:relative;min-height:410px;border-radius:34px;background:var(--sage);overflow:hidden;display:grid;place-items:center}.heroart:before,.heroart:after{content:"";position:absolute;border-radius:50%;background:#f9d4bd}.heroart:before{width:170px;height:170px;top:-55px;right:-35px}.heroart:after{width:110px;height:110px;bottom:-38px;left:-20px;background:var(--lime)}.artnote{position:absolute;z-index:2;background:var(--paper);padding:10px 15px;border-radius:14px;box-shadow:var(--shadow);font-weight:850;font-size:13px}.note1{top:35px;left:25px;transform:rotate(-5deg)}.note2{bottom:32px;right:23px;transform:rotate(4deg)}.dogsvg{width:min(90%,460px);position:relative;z-index:1}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;text-decoration:none;border:0;border-radius:999px;padding:13px 20px;font-weight:850;cursor:pointer}.primary{background:var(--green);color:white}.secondary{background:var(--paper);color:var(--green);border:1px solid var(--line)}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:6px 0 42px}.stat{background:var(--paper);border:1px solid var(--line);border-radius:20px;padding:20px}.stat strong{display:block;font-size:32px;letter-spacing:-.06em;color:var(--green)}.stat span{font-size:13px;color:var(--muted);font-weight:750}.section{padding:54px 0;border-top:1px solid var(--line)}.sectionhead{display:flex;justify-content:space-between;gap:25px;align-items:end;margin-bottom:25px}.sectionhead p{max-width:470px;color:var(--muted);margin:0}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.card{background:var(--paper);border:1px solid var(--line);border-radius:23px;padding:22px;box-shadow:0 6px 20px #263d3008}.iconbubble{width:48px;height:48px;border-radius:16px;background:var(--sage);display:grid;place-items:center;font-size:24px;margin-bottom:17px}.card p{color:var(--muted);margin-bottom:0}.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:13px}.step{background:var(--paper);border:1px solid var(--line);border-radius:22px;padding:20px}.stepnum{font-size:12px;font-weight:950;color:#b56e55;letter-spacing:.13em}.step h3{margin:8px 0}.step p{font-size:14px;color:var(--muted);margin:0}.tag{display:inline-block;background:var(--sage);color:var(--green);padding:5px 9px;border-radius:999px;font-size:11px;font-weight:900;margin-bottom:10px}.productgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.product{background:var(--paper);border:1px solid var(--line);border-radius:22px;overflow:hidden}.producttop{height:118px;background:var(--sage);display:grid;place-items:center;font-size:45px;position:relative}.producttop:after{content:"";position:absolute;width:85px;height:85px;border:1px dashed #6d8c75;border-radius:50%}.productbody{padding:18px}.productbody p{color:var(--muted);font-size:14px;margin-bottom:0}.productbody small{color:var(--green);font-weight:900;text-transform:uppercase;letter-spacing:.08em}.offer{background:var(--green);color:#fff;border-radius:30px;padding:34px;display:grid;grid-template-columns:1fr 1fr;gap:20px;align-items:center}.offer h2{color:#fff}.offer p{color:#e3eee5}.offergrid{display:grid;grid-template-columns:1fr 1fr;gap:12px}.offerbox{background:#ffffff16;border:1px solid #ffffff35;border-radius:20px;padding:20px}.offerbox strong{display:block;font-size:42px;line-height:1.1;letter-spacing:-.06em;color:var(--lime)}.offerbox span{font-size:13px;font-weight:800;color:#f2f5ed}.idea{display:grid;grid-template-columns:150px 1fr;gap:18px;padding:18px 0;border-bottom:1px solid var(--line)}.idea:last-child{border:0}.idea label{font-size:12px;font-weight:950;text-transform:uppercase;letter-spacing:.1em;color:#b56e55}.idea p{color:var(--muted);margin:5px 0 0}.tip{background:#f8dfd1;border-radius:20px;padding:20px;color:#5e4339;margin-top:18px}.faq details{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:17px 19px;margin:10px 0}.faq summary{font-weight:850;cursor:pointer}.faq details p{color:var(--muted);margin:12px 0 0}.footer{background:#e8e9dd;padding:35px 0;color:var(--muted)}.footerinner{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}.footer strong{color:var(--green)}.hidden{display:none!important}.small{font-size:13px;color:var(--muted)}.divider{height:1px;background:var(--line);margin:24px 0}
+@media(max-width:800px){.hero{grid-template-columns:1fr}.heroart{min-height:330px}.cards,.productgrid{grid-template-columns:repeat(2,1fr)}.steps{grid-template-columns:repeat(2,1fr)}.offer{grid-template-columns:1fr}.navlinks{display:none;position:absolute;top:75px;left:12px;right:12px;background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:10px;box-shadow:var(--shadow);flex-direction:column;align-items:stretch}.navlinks.open{display:flex}.navlinks button{text-align:left}.menu{display:block}}
+@media(max-width:520px){.shell{padding:0 17px}.cards,.productgrid,.steps,.stats{grid-template-columns:1fr 1fr}.stat{padding:15px}.stat strong{font-size:27px}.sectionhead{display:block}.idea{grid-template-columns:1fr;gap:5px}.offer{padding:24px}.offergrid{grid-template-columns:1fr 1fr}.heroart{min-height:280px}}
+</style>
+</head>
+<body>
+<header class="topbar"><div class="shell nav">
+<a class="brand" href="#" aria-label="PetTideology Creator Hub"><span class="brandmark">🐾</span><span>PetTideology <span style="font-weight:600;color:#718174">CREATOR HUB</span></span></a>
+<button class="menu" id="menuBtn" aria-label="Toggle navigation">Menu ☰</button>
+<nav class="navlinks" id="navlinks" aria-label="Main navigation">
+<button class="active" data-target="home">Start</button><button data-target="start">Make my first video</button><button data-target="ideas">Content ideas</button><button data-target="products">Your products</button><button data-target="program">The program</button>
+</nav></div></header>
+<main class="shell">
+<section id="home" class="hero">
+<div><span class="eyebrow">Welcome to the PetTideology creator hub</span>
+<h1>Your dog's wellness.<br>Your story.</h1>
+<p class="lead">Bring your gifted PetTideology protocol into your real routine. Share what caring for your dog looks like in your own voice, with content your community will enjoy.</p>
+<div class="actions"><a class="btn primary" href="#start">Let's make your first video <span>→</span></a><a class="btn secondary" href="#products">Meet the protocols</a></div>
+<p class="small" style="margin-top:16px">Real dogs. Real routines. Honest creator experiences.</p></div>
+<div class="heroart"><span class="artnote note1">A little more tail-wagging 🐕</span>
+<svg class="dogsvg" viewBox="0 0 500 390" role="img" aria-label="Illustration of a happy dog with wellness sparkles">
+<ellipse cx="255" cy="340" rx="155" ry="20" fill="#9bb39c" opacity=".45"/>
+<path d="M130 225 Q76 180 92 126 Q110 160 150 166" fill="none" stroke="#8b5d42" stroke-width="25" stroke-linecap="round"/>
+<path d="M145 170 Q120 115 165 80 Q205 48 280 75 Q355 97 366 176 L355 270 Q340 320 270 321 L180 307 Q130 280 145 170Z" fill="#c58a61"/>
+<path d="M158 125 Q118 88 145 42 Q188 57 204 111Z" fill="#80543e"/>
+<path d="M304 106 Q350 57 386 92 Q393 139 350 164Z" fill="#80543e"/>
+<ellipse cx="250" cy="220" rx="103" ry="88" fill="#e7c49e"/>
+<ellipse cx="220" cy="173" rx="11" ry="14" fill="#263b31"/><ellipse cx="302" cy="173" rx="11" ry="14" fill="#263b31"/>
+<path d="M246 205 Q260 190 276 205 Q272 224 260 225 Q248 223 246 205Z" fill="#263b31"/>
+<path d="M260 224 Q258 249 236 250 M260 224 Q265 249 286 249" fill="none" stroke="#754d3a" stroke-width="5" stroke-linecap="round"/>
+<path d="M190 290 Q175 330 190 340 L224 340 Q235 329 228 303 M300 298 Q295 326 306 340 L340 340 Q349 329 333 290" fill="#c58a61"/>
+<path d="M373 200 l13 -20 13 20 20 4 -20 13 -3 20 -13 -18 -20 -4Z" fill="#f3a083"/>
+<path d="M94 240 l8 -13 9 13 14 3 -13 9 -2 14 -9 -12 -14 -3Z" fill="#f3a083"/>
+<circle cx="396" cy="65" r="8" fill="#d5e5a5"/><circle cx="105" cy="75" r="6" fill="#d5e5a5"/>
+</svg><span class="artnote note2">Made for their everyday ✨</span></div>
+</section>
+<div class="stats">
+<div class="stat"><strong>10%</strong><span>Commission on net sales</span></div>
+<div class="stat"><strong>20%</strong><span>Your audience discount</span></div>
+<div class="stat"><strong>1–2</strong><span>Posts per month</span></div>
+</div>
+<section class="section" id="start">
+<div class="sectionhead"><div><span class="eyebrow">01 · Start here</span><h2>Make your first video</h2></div><p>No need for a perfect production. Your community follows you for your point of view. Keep it natural, useful, and true to your dog's routine.</p></div>
+<div class="steps">
+<div class="step"><span class="stepnum">STEP 01</span><div class="iconbubble">📦</div><h3>Unbox & explore</h3><p>Show the PetTideology product you received. Share what caught your attention and which wellness goal it is designed to support.</p></div>
+<div class="step"><span class="stepnum">STEP 02</span><div class="iconbubble">🐶</div><h3>Make it personal</h3><p>Introduce your dog and the everyday routine or wellness interest that made this protocol relevant to you.</p></div>
+<div class="step"><span class="stepnum">STEP 03</span><div class="iconbubble">🎥</div><h3>Show the routine</h3><p>Capture the product, serving directions, and how you incorporate it according to the label. Keep the experience honest.</p></div>
+<div class="step"><span class="stepnum">STEP 04</span><div class="iconbubble">📲</div><h3>Share & tag</h3><p>Post on your agreed social channel, tag PetTideology, and include your unique affiliate link or discount code so followers can shop.</p></div>
+</div>
+<div class="tip"><strong>Creator note:</strong> Talk about your own experience and the product's intended wellness support. Please don't claim that a supplement diagnoses, treats, cures, or prevents a disease, or promise specific results.</div>
+</section>
+<section class="section" id="ideas">
+<div class="sectionhead"><div><span class="eyebrow">02 · What to post</span><h2>Find your content angle</h2></div><p>Pick a hook that fits your dog's personality and your usual content style. You don't have to use every idea—choose the one that feels most natural.</p></div>
+<div class="card">
+<div class="idea"><label>Everyday routine</label><div><h3>"A little look at my dog's daily wellness routine"</h3><p>Film a morning or evening routine, with the product naturally included alongside your dog's regular care.</p></div></div>
+<div class="idea"><label>Product discovery</label><div><h3>"What I look for in a dog supplement"</h3><p>Share what matters to you when researching pet wellness products, such as ingredients, clear directions, and quality information.</p></div></div>
+<div class="idea"><label>Active dogs</label><div><h3>"Getting ready for another adventure together"</h3><p>Show walks, hikes, playtime, or training, and talk about why supporting your dog's everyday wellness matters to you.</p></div></div>
+<div class="idea"><label>Senior dogs</label><div><h3>"The little things I do for my senior pup"</h3><p>Share the routines and thoughtful care that help you make the most of everyday moments with an older dog.</p></div></div>
+<div class="idea"><label>First impressions</label><div><h3>"Trying a new addition to our dog's routine"</h3><p>Unbox the product, explain the protocol you received, and share your honest first impressions without implying results you haven't observed.</p></div></div>
+<div class="idea"><label>Educational</label><div><h3>"Getting curious about peptide-based pet wellness"</h3><p>Introduce the idea of targeted protocols using only information supplied in the official product materials. Keep scientific explanations accurate and simple.</p></div></div>
+</div>
+<div class="tip"><strong>Easy video framework:</strong> Hook → your dog's context → introduce the protocol → show the routine → share your honest takeaway → invite viewers to explore with your 20% discount.</div>
+</section>
+<section class="section" id="products">
+<div class="sectionhead"><div><span class="eyebrow">03 · Your products</span><h2>Get to know the protocols</h2></div><p>PetTideology organizes its range around different canine wellness goals. Your gifted product and content focus should match the protocol you were sent.</p></div>
+<div class="productgrid">
+<article class="product"><div class="producttop">🌿</div><div class="productbody"><small>Calm</small><h3>Calm Protocol</h3><p>Designed to support relaxation and a balanced response to everyday stressors.</p></div></article>
+<article class="product"><div class="producttop">⚡</div><div class="productbody"><small>Vitality</small><h3>Energy Protocol</h3><p>Designed to support energy, vitality, and active everyday routines.</p></div></article>
+<article class="product"><div class="producttop">🛡️</div><div class="productbody"><small>Resilience</small><h3>Immunity Protocol</h3><p>Designed to support immune balance and gut wellness.</p></div></article>
+<article class="product"><div class="producttop">🐾</div><div class="productbody"><small>Mobility</small><h3>Injury Repair Protocol</h3><p>Designed to support mobility, tissue wellness, and recovery-related needs.</p></div></article>
+<article class="product"><div class="producttop">🌱</div><div class="productbody"><small>Internal wellness</small><h3>Internal Health Protocol</h3><p>Designed to support foundational internal wellness and metabolic balance.</p></div></article>
+<article class="product"><div class="producttop">☀️</div><div class="productbody"><small>Healthy aging</small><h3>Longevity Protocol</h3><p>Designed to support healthy aging and long-term vitality.</p></div></article>
+</div>
+<p class="small" style="margin-top:16px">Always follow the product label for serving instructions and suitability. If your dog has a health condition or takes medication, check with your veterinarian before introducing a supplement.</p>
+</section>
+<section class="section" id="program">
+<div class="offer">
+<div><span class="eyebrow" style="color:var(--lime)">04 · The program</span><h2>Good things are better shared.</h2><p>Share PetTideology with your community and earn commission when your audience shops through your unique affiliate link. Your followers receive a discount, too.</p><a class="btn secondary" href="https://pettideology.com/" target="_blank" rel="noopener">Explore PetTideology ↗</a></div>
+<div class="offergrid"><div class="offerbox"><strong>10%</strong><span>Commission on net sales</span></div><div class="offerbox"><strong>20%</strong><span>Discount for your audience</span></div></div>
+</div>
+<div style="height:24px"></div>
+<div class="cards">
+<div class="card"><div class="iconbubble">🔗</div><h3>Your affiliate link</h3><p>Use your unique tracking link when sharing PetTideology. It helps attribute eligible purchases to your creator account.</p></div>
+<div class="card"><div class="iconbubble">💚</div><h3>Your community offer</h3><p>Share the 20% discount with your audience and make the offer easy to find in your caption, story, or bio link.</p></div>
+<div class="card"><div class="iconbubble">📅</div><h3>Stay connected</h3><p>Aim for 1–2 thoughtful posts per month and keep your affiliate details handy for future content opportunities.</p></div>
+</div>
+<div class="section" style="padding-bottom:0;border:0">
+<div class="sectionhead"><div><span class="eyebrow">After you post</span><h2>What's next?</h2></div><p>Once your content is live, help the team find it and make sure your affiliate details are in place.</p></div>
+<div class="steps">
+<div class="step"><span class="stepnum">01</span><h3>Send your post</h3><p>Share the live URL with the PetTideology team or submit it through your creator platform.</p></div>
+<div class="step"><span class="stepnum">02</span><h3>Check your link</h3><p>Make sure your unique affiliate link is working and your audience discount is visible at checkout.</p></div>
+<div class="step"><span class="stepnum">03</span><h3>Track activity</h3><p>Use your affiliate dashboard to review eligible clicks, orders, and commission activity.</p></div>
+<div class="step"><span class="stepnum">04</span><h3>Keep sharing</h3><p>Continue creating authentic content that fits your dog's routine and your community's interests.</p></div>
+</div>
+</div>
+</section>
+<section class="section faq" id="faq">
+<div class="sectionhead"><div><span class="eyebrow">A few helpful details</span><h2>Creator FAQs</h2></div><p>Quick answers to help you get started. For account-specific details, check your affiliate platform or contact your PetTideology campaign contact.</p></div>
+<details><summary>What does my audience receive?</summary><p>Your audience receives 20% off through your unique affiliate link or approved discount code, subject to the offer terms configured for the campaign.</p></details>
+<details><summary>How much commission do I earn?</summary><p>The creator offer is 10% commission on eligible net sales attributed to your affiliate link, subject to the affiliate program's terms and adjustments for cancellations, refunds, or other exclusions.</p></details>
+<details><summary>How often should I post?</summary><p>The suggested cadence is 1–2 posts per month. Follow any specific deliverables agreed with the PetTideology team for your campaign.</p></details>
+<details><summary>Which product should I feature?</summary><p>Focus on the protocol you received and the wellness area it is designed to support. Refer to the official product page and label for accurate descriptions.</p></details>
+<details><summary>Can I talk about results?</summary><p>You can share your genuine personal experience, but do not guarantee outcomes or make disease-treatment, prevention, or cure claims. Results can vary, and supplement content should not replace veterinary advice.</p></details>
+<details><summary>Where can I learn more about the brand?</summary><p>Visit <a href="https://pettideology.com/" target="_blank" rel="noopener">pettideology.com</a> for current product information, ingredient details, and brand updates.</p></details>
+</section>
+</main>
+<footer class="footer"><div class="shell footerinner"><div><strong>PetTideology Creator Hub</strong><br><span class="small">Your dog's wellness. Your story.</span></div><div class="small">CREATOR HUB · 2026<br><a href="https://pettideology.com/" target="_blank" rel="noopener">Visit PetTideology ↗</a></div></div></footer>
+<script>
+const buttons=[...document.querySelectorAll('.navlinks button')];
+buttons.forEach(b=>b.addEventListener('click',()=>{document.getElementById(b.dataset.target)?.scrollIntoView({behavior:'smooth'});buttons.forEach(x=>x.classList.toggle('active',x===b));document.getElementById('navlinks').classList.remove('open')}));
+document.getElementById('menuBtn').addEventListener('click',()=>document.getElementById('navlinks').classList.toggle('open'));
+const sections=['home','start','ideas','products','program'];
+const observer=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){buttons.forEach(b=>b.classList.toggle('active',b.dataset.target===e.target.id))}}),{rootMargin:'-30% 0px -60% 0px'});
+sections.forEach(id=>{const el=document.getElementById(id);if(el)observer.observe(el)});
+</script>
+</body></html>

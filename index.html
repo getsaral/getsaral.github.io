@@ -19,7 +19,7 @@ main{padding:38px 0 70px}.eyebrow{display:inline-flex;align-items:center;gap:8px
 <a class="brand" href="#" aria-label="PetTideology Creator Hub"><span class="brandmark">🐾</span><span>PetTideology <span style="font-weight:600;color:#718174">CREATOR PLAYBOOK</span></span></a>
 <button class="menu" id="menuBtn" aria-label="Toggle navigation">Menu ☰</button>
 <nav class="navlinks" id="navlinks" aria-label="Main navigation">
-<button class="active" data-target="home">Start</button><button data-target="start">Make my first video</button><button data-target="ideas">Content ideas</button><button data-target="content">How Content Works</button><button data-target="products">Your products</button><button data-target="program">The program</button>
+<button class="active" data-target="home">Start</button><button data-target="start">Make my first video</button><button data-target="ideas">Content ideas</button><button data-target="content">How Content Works</button><button data-target="products">Your products</button><button data-target="program">The program</button><button data-target="community">Join Community</button>
 </nav></div></header>
 <main class="shell">
 <section id="home" class="hero">
@@ -94,7 +94,7 @@ main{padding:38px 0 70px}.eyebrow{display:inline-flex;align-items:center;gap:8px
 </section>
 <section class="section" id="program">
 <div class="offer">
-<div><span class="eyebrow" style="color:var(--lime)">04 · The program</span><h2>Good things are better shared.</h2><p>Share PetTideology with your community and earn commission when your audience shops through your unique affiliate link. Your followers receive a discount, too.</p><a class="btn secondary" href="https://pettideology.com/" target="_blank" rel="noopener">Explore PetTideology ↗</a></div>
+<div><span class="eyebrow" style="color:var(--lime)">05 · The program</span><h2>Good things are better shared.</h2><p>Share PetTideology with your community and earn commission when your audience shops through your unique affiliate link. Your followers receive a discount, too.</p><a class="btn secondary" href="https://pettideology.com/" target="_blank" rel="noopener">Explore PetTideology ↗</a></div>
 <div class="offergrid"><div class="offerbox"><strong>$20</strong><span>Commission per eligible sale</span></div><div class="offerbox"><strong>20%</strong><span>Discount for your audience</span></div></div>
 </div>
 <div style="height:24px"></div>
@@ -113,6 +113,17 @@ main{padding:38px 0 70px}.eyebrow{display:inline-flex;align-items:center;gap:8px
 </div>
 </div>
 </section>
+<section class="section" id="community">
+<div class="sectionhead"><div><span class="eyebrow">06 · Grow your community</span><h2>Join pet-parent communities</h2></div><p>A simple way to meet more people who care about their dogs and help more pet parents discover PetTideology.</p></div>
+<div class="offer" style="background:var(--sage);color:var(--ink)">
+<div><span class="eyebrow">Your next little idea 🐾</span><h2 style="color:var(--ink)">Find your people.</h2><p style="color:var(--muted)">You could join a few dog-parent communities, pet wellness groups, or breed-specific groups on Facebook and other social platforms. Look for groups where people share advice, ask questions, and connect over life with their dogs.</p><p style="color:var(--muted)">When it feels relevant and welcome, share your experience with PetTideology and include your affiliate link so interested pet parents can learn more and shop through your link.</p></div>
+<div class="offergrid">
+<div class="offerbox" style="background:var(--paper);border-color:var(--line)"><strong style="color:var(--green)">💬</strong><span style="color:var(--muted)">Connect with other dog parents and join genuine conversations.</span></div>
+<div class="offerbox" style="background:var(--paper);border-color:var(--line)"><strong style="color:var(--green)">🔗</strong><span style="color:var(--muted)">Share your experience and affiliate link when group rules allow.</span></div>
+</div>
+</div>
+<div class="tip"><strong>A quick reminder:</strong> Check each group's rules before sharing links, avoid posting the same message everywhere, and be transparent that your link is an affiliate link. Focus on being helpful and sharing your genuine experience first. 😊</div>
+</section>
 <section class="section faq" id="faq">
 <div class="sectionhead"><div><span class="eyebrow">A few helpful details</span><h2>Creator FAQs</h2></div><p>Quick answers to help you get started. For account-specific details, check your affiliate platform or contact your PetTideology campaign contact.</p></div>
 <details><summary>What does my audience receive?</summary><p>Your audience receives 20% off through your unique affiliate link or approved discount code, subject to the offer terms configured for the campaign.</p></details>
@@ -128,7 +139,7 @@ main{padding:38px 0 70px}.eyebrow{display:inline-flex;align-items:center;gap:8px
 const buttons=[...document.querySelectorAll('.navlinks button')];
 buttons.forEach(b=>b.addEventListener('click',()=>{document.getElementById(b.dataset.target)?.scrollIntoView({behavior:'smooth'});buttons.forEach(x=>x.classList.toggle('active',x===b));document.getElementById('navlinks').classList.remove('open')}));
 document.getElementById('menuBtn').addEventListener('click',()=>document.getElementById('navlinks').classList.toggle('open'));
-const sections=['home','start','ideas','content','products','program'];
+const sections=['home','start','ideas','content','products','program','community'];
 const observer=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){buttons.forEach(b=>b.classList.toggle('active',b.dataset.target===e.target.id))}}),{rootMargin:'-30% 0px -60% 0px'});
 sections.forEach(id=>{const el=document.getElementById(id);if(el)observer.observe(el)});
 </script>

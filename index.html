@@ -19,7 +19,7 @@ main{padding:38px 0 70px}.eyebrow{display:inline-flex;align-items:center;gap:8px
 <a class="brand" href="#" aria-label="PetTideology Creator Hub"><span class="brandmark">🐾</span><span>PetTideology <span style="font-weight:600;color:#718174">CREATOR PLAYBOOK</span></span></a>
 <button class="menu" id="menuBtn" aria-label="Toggle navigation">Menu ☰</button>
 <nav class="navlinks" id="navlinks" aria-label="Main navigation">
-<button class="active" data-target="home">Start</button><button data-target="start">Make my first video</button><button data-target="ideas">Content ideas</button><button data-target="products">Your products</button><button data-target="program">The program</button>
+<button class="active" data-target="home">Start</button><button data-target="start">Make my first video</button><button data-target="ideas">Content ideas</button><button data-target="content">How Content Works</button><button data-target="products">Your products</button><button data-target="program">The program</button>
 </nav></div></header>
 <main class="shell">
 <section id="home" class="hero">
@@ -72,6 +72,14 @@ main{padding:38px 0 70px}.eyebrow{display:inline-flex;align-items:center;gap:8px
 </div>
 <div class="tip"><strong>Easy video framework:</strong> Hook → your dog's context → introduce the protocol → show the routine → share your honest takeaway → invite viewers to explore with your 20% discount.</div>
 </section>
+<section class="section" id="content">
+<div class="sectionhead"><div><span class="eyebrow">03 · Content strategy</span><h2>How Content Works</h2></div><p>Here's how your content can work together to reach new people, build interest, and help turn that interest into sales.</p></div>
+<div class="cards">
+<div class="card"><div class="iconbubble">🎬</div><h3>Feed posts and Reels help you reach new people</h3><p>Show how PetTideology fits into your dog's wellness routine and what makes it worth exploring.</p></div>
+<div class="card"><div class="iconbubble">📲</div><h3>Stories with your affiliate link help drive sales</h3><p>Follow up with your experience, answer questions, and give interested viewers a direct link to shop.</p></div>
+<div class="card"><div class="iconbubble">🔗</div><h3>Add your affiliate link to your bio</h3><p>Keeping your link in your bio makes it easy for people who discover your feed posts to find and shop through your link.</p></div>
+</div>
+</section>
 <section class="section" id="products">
 <div class="sectionhead"><div><span class="eyebrow">03 · Your products</span><h2>Get to know the protocols</h2></div><p>PetTideology organizes its range around different canine wellness goals. Your gifted product and content focus should match the protocol you were sent.</p></div>
 <div class="productgrid">
@@ -120,7 +128,7 @@ main{padding:38px 0 70px}.eyebrow{display:inline-flex;align-items:center;gap:8px
 const buttons=[...document.querySelectorAll('.navlinks button')];
 buttons.forEach(b=>b.addEventListener('click',()=>{document.getElementById(b.dataset.target)?.scrollIntoView({behavior:'smooth'});buttons.forEach(x=>x.classList.toggle('active',x===b));document.getElementById('navlinks').classList.remove('open')}));
 document.getElementById('menuBtn').addEventListener('click',()=>document.getElementById('navlinks').classList.toggle('open'));
-const sections=['home','start','ideas','products','program'];
+const sections=['home','start','ideas','content','products','program'];
 const observer=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){buttons.forEach(b=>b.classList.toggle('active',b.dataset.target===e.target.id))}}),{rootMargin:'-30% 0px -60% 0px'});
 sections.forEach(id=>{const el=document.getElementById(id);if(el)observer.observe(el)});
 </script>

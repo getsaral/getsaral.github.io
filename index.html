@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#f6f1e8">
-<title>PetTideology Creator Hub</title>
+<title>PetTideology Creator Playbook</title>
 <style>
 :root{--ink:#243b32;--muted:#65766b;--cream:#f6f1e8;--paper:#fffdf8;--sage:#dce8d9;--green:#355b48;--lime:#d5e5a5;--coral:#ef9b7d;--line:#d9dfd3;--shadow:0 16px 45px #263d3012}
 *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font-family:ui-rounded,"Avenir Next",Avenir,system-ui,-apple-system,sans-serif;line-height:1.55}
@@ -16,7 +16,7 @@ main{padding:38px 0 70px}.eyebrow{display:inline-flex;align-items:center;gap:8px
 </head>
 <body>
 <header class="topbar"><div class="shell nav">
-<a class="brand" href="#" aria-label="PetTideology Creator Hub"><span class="brandmark">🐾</span><span>PetTideology <span style="font-weight:600;color:#718174">CREATOR PLAYBOOK</span></span></a>
+<a class="brand" href="#" aria-label="PetTideology Creator Playbook"><span class="brandmark">🐾</span><span>PetTideology <span style="font-weight:600;color:#718174">CREATOR PLAYBOOK</span></span></a>
 <button class="menu" id="menuBtn" aria-label="Toggle navigation">Menu ☰</button>
 <nav class="navlinks" id="navlinks" aria-label="Main navigation">
 <button class="active" data-target="home">Start</button><button data-target="start">Make my first video</button><button data-target="ideas">Content ideas</button><button data-target="content">How Content Works</button><button data-target="products">Your products</button><button data-target="program">The program</button><button data-target="community">Join Community</button>
@@ -134,7 +134,7 @@ main{padding:38px 0 70px}.eyebrow{display:inline-flex;align-items:center;gap:8px
 <details><summary>Where can I learn more about the brand?</summary><p>Visit <a href="https://pettideology.com/" target="_blank" rel="noopener">pettideology.com</a> for current product information, ingredient details, and brand updates.</p></details>
 </section>
 </main>
-<footer class="footer"><div class="shell footerinner"><div><strong>PetTideology Creator Hub</strong><br><span class="small">Your dog's wellness. Your story.</span></div><div class="small">CREATOR PLAYBOOK · 2026<br><a href="https://pettideology.com/" target="_blank" rel="noopener">Visit PetTideology ↗</a></div></div></footer>
+<footer class="footer"><div class="shell footerinner"><div><strong>PetTideology Creator Playbook</strong><br><span class="small">Your dog's wellness. Your story.</span></div><div class="small">CREATOR PLAYBOOK · 2026<br><a href="https://pettideology.com/" target="_blank" rel="noopener">Visit PetTideology ↗</a></div></div></footer>
 <script>
 const buttons=[...document.querySelectorAll('.navlinks button')];
 buttons.forEach(b=>b.addEventListener('click',()=>{document.getElementById(b.dataset.target)?.scrollIntoView({behavior:'smooth'});buttons.forEach(x=>x.classList.toggle('active',x===b));document.getElementById('navlinks').classList.remove('open')}));

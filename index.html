@@ -100,11 +100,33 @@ body{
 @media(max-width:800px){.brand-logo{width:180px;height:43px;max-height:43px}}
 @media(max-width:520px){.brand{padding:4px 7px}.brand-logo{width:150px;height:38px;max-height:38px}}
 
+
+/* Reliability and photography refresh */
+.brand{display:flex;align-items:center;gap:9px;background:#fff;border:1px solid #d8eeee;border-radius:10px;padding:5px 10px;line-height:1;min-width:0}
+.brand-logo{display:block;width:42px;height:42px;max-width:none;max-height:none;object-fit:contain;flex:0 0 42px}
+.brand-wordmark{display:flex;flex-wrap:wrap;align-items:baseline;gap:0;color:#087f90;font-size:24px;font-weight:900;letter-spacing:-.065em;line-height:1}
+.brand-wordmark small{display:block;flex-basis:100%;font-size:7px;letter-spacing:.14em;font-weight:800;color:#65777b;margin-top:3px}
+.brand-pet{color:#087f90}.brand-tideology{color:#159eaa;font-weight:650}
+@media(max-width:520px){.brand{gap:6px;padding:4px 7px}.brand-logo{width:34px;height:34px;flex-basis:34px}.brand-wordmark{font-size:20px}.brand-wordmark small{font-size:6px}}
+/* Real PetTideology lifestyle photography replaces decorative emoji tiles */
+.iconbubble{display:block;width:100%;height:132px;border-radius:15px;margin:0 0 16px;background-size:cover;background-position:center;background-repeat:no-repeat;border:1px solid #d8eeee;font-size:0;color:transparent}
+#start .step:nth-child(1) .iconbubble{background-image:url('https://pettideology.com/wp-content/uploads/Healthy-Aging-and-Longevity-Support-for-Dogs.webp')}
+#start .step:nth-child(2) .iconbubble{background-image:url('https://pettideology.com/wp-content/uploads/Supporting-Mobility-and-Recovery-in-Dogs_2-1920x1072.jpg')}
+#start .step:nth-child(3) .iconbubble{background-image:url('https://pettideology.com/wp-content/uploads/Gut-Health-and-Internal-Wellness-for-Dogs_2-1920x1080.jpg')}
+#start .step:nth-child(4) .iconbubble{background-image:url('https://pettideology.com/wp-content/uploads/Healthy-Aging-and-Longevity-Support-for-Dogs.webp')}
+#content .card:nth-child(1) .iconbubble{background-image:url('https://pettideology.com/wp-content/uploads/Healthy-Aging-and-Longevity-Support-for-Dogs.webp')}
+#content .card:nth-child(2) .iconbubble{background-image:url('https://pettideology.com/wp-content/uploads/Supporting-Mobility-and-Recovery-in-Dogs_2-1920x1072.jpg')}
+#content .card:nth-child(3) .iconbubble{background-image:url('https://pettideology.com/wp-content/uploads/Gut-Health-and-Internal-Wellness-for-Dogs_2-1920x1080.jpg')}
+#community .offerbox strong{display:block;height:112px;width:100%;font-size:0;color:transparent;background-size:cover;background-position:center;border-radius:12px;margin-bottom:10px}
+#community .offergrid .offerbox:nth-child(1) strong{background-image:url('https://pettideology.com/wp-content/uploads/Supporting-Mobility-and-Recovery-in-Dogs_2-1920x1072.jpg')}
+#community .offergrid .offerbox:nth-child(2) strong{background-image:url('https://pettideology.com/wp-content/uploads/Gut-Health-and-Internal-Wellness-for-Dogs_2-1920x1080.jpg')}
+.commission-offer .offerbox strong{color:#fff!important}
+
 </style>
 </head>
 <body>
 <header class="topbar"><div class="shell nav">
-<a class="brand" href="https://pettideology.com/" aria-label="PetTideology home"><img class="brand-logo" src="/assets/pettideology-logo.svg" alt="PetTideology — Because pets deserve more"></a>
+<a class="brand" href="https://pettideology.com/" aria-label="PetTideology home"><img class="brand-logo" src="https://pettideology.com/wp-content/uploads/Icons-9-scaled.png" alt="" aria-hidden="true"><span class="brand-wordmark"><span class="brand-pet">Pet</span><span class="brand-tideology">Tideology</span><small>BECAUSE PETS DESERVE MORE</small></span></a>
 <button class="menu" id="menuBtn" aria-label="Toggle navigation" aria-expanded="false" aria-controls="navlinks">Menu ☰</button>
 <nav class="navlinks" id="navlinks" aria-label="Main navigation">
 <button class="active" data-target="home">Start</button><button data-target="start">Make my first video</button><button data-target="ideas">Content ideas</button><button data-target="content">How Content Works</button><button data-target="products">Your products</button><button data-target="program">The program</button><button data-target="community">Join Community</button><button data-target="faq">FAQs</button>
@@ -166,7 +188,7 @@ body{
 <p class="small" style="margin-top:16px">Always follow the product label for serving instructions and suitability. If your dog has a health condition or takes medication, check with your veterinarian before introducing a supplement.</p>
 </section>
 <section class="section" id="program">
-<div class="offer">
+<div class="offer commission-offer">
 <div><span class="eyebrow" style="color:var(--lime)">05 · The program</span><h2>Good things are better shared.</h2><p>Share PetTideology with your community and earn commission when your audience shops through your unique affiliate link. Your followers receive a discount, too.</p><a class="btn secondary" href="https://pettideology.com/" target="_blank" rel="noopener">Explore PetTideology ↗</a></div>
 <div class="offergrid"><div class="offerbox"><strong>$20</strong><span>Commission per eligible sale</span></div><div class="offerbox"><strong>20%</strong><span>Discount for your audience</span></div></div>
 </div>

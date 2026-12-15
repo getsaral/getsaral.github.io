@@ -83,11 +83,28 @@ body{
 .brand-logo{display:block;width:190px;height:auto;max-height:42px;object-fit:contain}
 @media(max-width:520px){.brand{padding:4px 7px}.brand-logo{width:155px;max-height:36px}}
 
+
+/* Follow-up brand fixes: robust logo sizing and aqua-filled content panels */
+.brand{display:flex;align-items:center;justify-content:center;flex:0 0 auto;background:#fff;border:1px solid #d8eeee;border-radius:10px;padding:5px 10px;line-height:1}
+.brand-logo{display:block;width:205px;height:48px;max-width:100%;max-height:48px;object-fit:contain;object-position:left center}
+.stat,.card,.step,.product,.faq details{
+  background:#eaf7f7;
+  border:1px solid #cce8e9;
+  box-shadow:0 6px 18px #087f9010;
+}
+.producttop{background:#e0f2f2}
+.productbody{background:#eaf7f7}
+.tip{background:#dff1f1;border:1px solid #c7e5e6;color:#29474c}
+.offerbox{background:#ffffff30;border-color:#ffffff55}
+.idea{border-color:#cce5e6}
+@media(max-width:800px){.brand-logo{width:180px;height:43px;max-height:43px}}
+@media(max-width:520px){.brand{padding:4px 7px}.brand-logo{width:150px;height:38px;max-height:38px}}
+
 </style>
 </head>
 <body>
 <header class="topbar"><div class="shell nav">
-<a class="brand" href="https://pettideology.com/" aria-label="PetTideology home"><img class="brand-logo" src="assets/pettideology-logo.svg" alt="PetTideology — Because pets deserve more"></a>
+<a class="brand" href="https://pettideology.com/" aria-label="PetTideology home"><img class="brand-logo" src="/assets/pettideology-logo.svg" alt="PetTideology — Because pets deserve more"></a>
 <button class="menu" id="menuBtn" aria-label="Toggle navigation" aria-expanded="false" aria-controls="navlinks">Menu ☰</button>
 <nav class="navlinks" id="navlinks" aria-label="Main navigation">
 <button class="active" data-target="home">Start</button><button data-target="start">Make my first video</button><button data-target="ideas">Content ideas</button><button data-target="content">How Content Works</button><button data-target="products">Your products</button><button data-target="program">The program</button><button data-target="community">Join Community</button><button data-target="faq">FAQs</button>

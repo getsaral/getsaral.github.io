@@ -147,6 +147,50 @@ body{
 #community .offer>div:first-child{max-width:850px}
 #community .offer p{color:var(--muted)!important}
 
+
+/* Requested layout refinement: smaller visual, stronger copy */
+#content .card{display:grid;grid-template-columns:76px minmax(0,1fr);column-gap:16px;align-items:start;padding:18px}
+#content .card .iconbubble{grid-column:1;grid-row:1 / span 2;width:76px;height:76px;min-height:76px;margin:0;border-radius:12px;background-size:cover;background-position:center}
+#content .card h3{grid-column:2;grid-row:1;margin:3px 0 6px;font-size:19px}
+#content .card p{grid-column:2;grid-row:2;font-size:14px;line-height:1.6}
+#program .cards .card .iconbubble{display:none!important}
+#program .cards .card{padding:25px 24px;min-height:160px;display:flex;flex-direction:column;justify-content:center}
+#program .cards .card h3{font-size:21px;margin:0 0 10px;color:#087f90}
+#program .cards .card p{font-size:15px;line-height:1.65}
+#community{background:#078b9a;color:#fff;border-top:0;border-radius:26px;padding:38px 34px;margin-top:28px;margin-bottom:25px}
+#community .sectionhead{margin-bottom:18px}
+#community .sectionhead .eyebrow,#community .sectionhead h2,#community .sectionhead p{color:#fff}
+#community .sectionhead .eyebrow:before{background:#bcebed}
+#community .offer{background:transparent!important;color:#fff!important;padding:0!important}
+#community .offer .eyebrow{color:#bcebed}
+#community .offer h2{color:#fff!important}
+#community .offer p{color:#efffff!important;max-width:900px}
+#community .offer p+p{margin-top:12px}
+#community .offer>div:first-child{max-width:100%}
+#community .offergrid{display:none!important}
+#community .tip{background:#ffffff18;border:1px solid #ffffff45;color:#fff;margin-top:20px}
+#community .tip strong{color:#fff}
+.brand-logo{width:116px;height:34px;max-height:34px;object-fit:contain;flex:0 0 auto}
+.brand{gap:6px;padding:3px 7px}
+.brand-wordmark{font-size:18px!important}
+.brand-wordmark small{font-size:6px!important}
+@media(max-width:800px){
+ #content .card{grid-template-columns:64px minmax(0,1fr);column-gap:13px}
+ #content .card .iconbubble{width:64px;height:64px;min-height:64px}
+ #community{padding:28px 22px}
+ .brand-logo{width:96px;height:30px;max-height:30px}
+ .brand-wordmark{font-size:16px!important}
+}
+@media(max-width:520px){
+ #content .card{grid-template-columns:1fr;gap:8px}
+ #content .card .iconbubble{grid-column:1;grid-row:1;width:64px;height:64px}
+ #content .card h3{grid-column:1;grid-row:2}
+ #content .card p{grid-column:1;grid-row:3}
+ #community{padding:24px 18px;border-radius:20px}
+ .brand-logo{width:82px;height:28px;max-height:28px}
+ .brand-wordmark{font-size:14px!important}
+}
+
 </style>
 </head>
 <body>

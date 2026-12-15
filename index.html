@@ -305,6 +305,21 @@ body{
   .topbar .brand-logo{width:102px;height:30px}
 }
 
+
+/* Slightly larger header logo for easier recognition */
+@media(min-width:901px){
+  .topbar .brand{padding:4px 9px!important;min-height:50px}
+  .topbar .brand-logo{width:174px;height:40px}
+}
+@media(min-width:521px) and (max-width:900px){
+  .topbar .brand{flex:0 1 145px;width:145px;min-height:48px}
+  .topbar .brand-logo{width:130px;height:38px}
+}
+@media(max-width:520px){
+  .topbar .brand{flex:0 1 122px;width:122px;min-height:42px;padding:3px 6px!important}
+  .topbar .brand-logo{width:108px;height:32px}
+}
+
 </style>
 </head>
 <body>

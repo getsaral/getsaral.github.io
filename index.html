@@ -348,6 +348,30 @@ body{
   border:1px solid #ffffff55!important;
 }
 
+
+/* Make the welcome line in the hero more prominent */
+#home > div:first-child > .eyebrow{
+  font-size:clamp(14px,1.25vw,16px)!important;
+  letter-spacing:.12em!important;
+  line-height:1.45!important;
+  gap:10px;
+}
+#home > div:first-child > .eyebrow:before{
+  width:30px;
+  height:3px;
+  flex:0 0 30px;
+}
+@media(max-width:520px){
+  #home > div:first-child > .eyebrow{
+    font-size:12px!important;
+    letter-spacing:.09em!important;
+  }
+  #home > div:first-child > .eyebrow:before{
+    width:22px;
+    flex-basis:22px;
+  }
+}
+
 </style>
 </head>
 <body>

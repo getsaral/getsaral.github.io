@@ -70,11 +70,24 @@ h1::first-line{color:#26383d}
 @media(max-width:800px){.navlinks{top:75px;background:#087f90;border-color:#ffffff30}.navlinks button{color:#fff}.navlinks button.active,.navlinks button:hover{background:#ffffff24;color:#fff}.hero-photo img{min-height:290px}}
 @media(max-width:520px){.brand-wordmark{font-size:24px}.producttop{height:180px}}
 
+
+/* Subtle PetTideology paw-print canvas and official logo */
+body{
+  background-color:#fff;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='280' height='280' viewBox='0 0 140 140'%3E%3Cg fill='%238bcfd0' opacity='.22' transform='translate(13 13) rotate(-18 55 55)'%3E%3Cellipse cx='54' cy='78' rx='25' ry='21'/%3E%3Cellipse cx='25' cy='49' rx='10' ry='14' transform='rotate(-25 25 49)'/%3E%3Cellipse cx='48' cy='31' rx='10' ry='14' transform='rotate(-8 48 31)'/%3E%3Cellipse cx='74' cy='32' rx='10' ry='14' transform='rotate(13 74 32)'/%3E%3Cellipse cx='94' cy='51' rx='10' ry='14' transform='rotate(28 94 51)'/%3E%3C/g%3E%3C/svg%3E");
+  background-size:280px 280px;
+  background-repeat:repeat;
+  background-attachment:fixed;
+}
+.brand{background:#fff;border-radius:8px;padding:5px 9px;line-height:0}
+.brand-logo{display:block;width:190px;height:auto;max-height:42px;object-fit:contain}
+@media(max-width:520px){.brand{padding:4px 7px}.brand-logo{width:155px;max-height:36px}}
+
 </style>
 </head>
 <body>
 <header class="topbar"><div class="shell nav">
-<a class="brand" href="https://pettideology.com/" aria-label="PetTideology home"><span class="brand-wordmark"><span class="brand-pet">Pet</span><span class="brand-tideology">Tideology</span></span></a>
+<a class="brand" href="https://pettideology.com/" aria-label="PetTideology home"><img class="brand-logo" src="assets/pettideology-logo.svg" alt="PetTideology — Because pets deserve more"></a>
 <button class="menu" id="menuBtn" aria-label="Toggle navigation" aria-expanded="false" aria-controls="navlinks">Menu ☰</button>
 <nav class="navlinks" id="navlinks" aria-label="Main navigation">
 <button class="active" data-target="home">Start</button><button data-target="start">Make my first video</button><button data-target="ideas">Content ideas</button><button data-target="content">How Content Works</button><button data-target="products">Your products</button><button data-target="program">The program</button><button data-target="community">Join Community</button><button data-target="faq">FAQs</button>
@@ -131,7 +144,7 @@ h1::first-line{color:#26383d}
 <a class="product product-link" href="https://pettideology.com/product/immunity/" target="_blank" rel="noopener"><div class="producttop"><img src="https://pettideology.com/wp-content/uploads/Pet_Tideology_Immunity_Front-300x300.webp" alt="PetTideology Immunity protocol jar" loading="lazy"></div><div class="productbody"><small>Resilience</small><h3>Immunity Protocol <span aria-hidden="true">↗</span></h3><p>Designed to support immune balance and gut wellness.</p></div></a>
 <a class="product product-link" href="https://pettideology.com/product/injury-repair/" target="_blank" rel="noopener"><div class="producttop"><img src="https://pettideology.com/wp-content/uploads/Pet_Tideology_Injury_Repair_Front-300x300.webp" alt="PetTideology Injury Repair protocol jar" loading="lazy"></div><div class="productbody"><small>Mobility</small><h3>Injury Repair Protocol <span aria-hidden="true">↗</span></h3><p>Designed to support mobility, tissue wellness, and recovery-related needs.</p></div></a>
 <a class="product product-link" href="https://pettideology.com/product/internal-health/" target="_blank" rel="noopener"><div class="producttop"><img src="https://pettideology.com/wp-content/uploads/Pet_Tideology_Internal_Health_Front-768x768.webp" alt="PetTideology Internal Health protocol jar" loading="lazy"></div><div class="productbody"><small>Internal wellness</small><h3>Internal Health Protocol <span aria-hidden="true">↗</span></h3><p>Designed to support foundational internal wellness and metabolic balance.</p></div></a>
-<a class="product product-link" href="https://pettideology.com/product/longevity/" target="_blank" rel="noopener"><div class="producttop"><img src="https://pettideology.com/wp-content/uploads/Featured_Protocol_Longevity-768x609.webp" alt="PetTideology Longevity protocol jar" loading="lazy"></div><div class="productbody"><small>Healthy aging</small><h3>Longevity Protocol <span aria-hidden="true">↗</span></h3><p>Designed to support healthy aging and long-term vitality.</p></div></a>
+<a class="product product-link" href="https://pettideology.com/product/longevity/" target="_blank" rel="noopener"><div class="producttop"><img src="https://pettideology.com/wp-content/uploads/Pet_Tideology_Internal_Health-768x768.webp" alt="PetTideology Longevity protocol jar" loading="lazy"></div><div class="productbody"><small>Healthy aging</small><h3>Longevity Protocol <span aria-hidden="true">↗</span></h3><p>Designed to support healthy aging and long-term vitality.</p></div></a>
 </div>
 <p class="small" style="margin-top:16px">Always follow the product label for serving instructions and suitability. If your dog has a health condition or takes medication, check with your veterinarian before introducing a supplement.</p>
 </section>

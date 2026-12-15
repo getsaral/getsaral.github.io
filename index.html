@@ -191,11 +191,56 @@ body{
  .brand-wordmark{font-size:14px!important}
 }
 
+
+/* Latest requested refinements */
+.brand{flex:0 0 150px;min-width:0;width:150px;padding:0;background:transparent;border:0;box-shadow:none;display:flex;align-items:center;justify-content:flex-start}
+.brand-logo{display:block;width:150px;height:48px;max-width:100%;max-height:48px;object-fit:contain;object-position:left center;flex:0 1 auto}
+.brand-wordmark{display:none!important}
+.nav{gap:16px}
+.navlinks{flex:1;min-width:0;justify-content:flex-end;gap:3px}
+.navlinks button{padding:9px 10px;font-size:13px;white-space:nowrap}
+#content .cards{grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+#content .card{display:flex;flex-direction:column;align-items:flex-start;justify-content:flex-start;min-height:205px;padding:26px 24px;border-radius:20px}
+#content .card .iconbubble{display:none!important}
+#content .card h3{font-size:21px;line-height:1.2;margin:0 0 13px;color:#087f90}
+#content .card p{font-size:15px;line-height:1.7;margin:0}
+#community .sectionhead{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center;gap:36px;margin-bottom:30px}
+#community .sectionhead>div{min-width:0}
+#community .sectionhead h2{margin:8px 0 0}
+#community .sectionhead>p{max-width:none;font-size:17px;line-height:1.65;margin:0}
+#community .offer{width:100%;min-height:300px;padding:36px 40px!important;display:flex;flex-direction:column;justify-content:center}
+#community .offer>div:first-child{width:100%;max-width:none}
+#community .offer h2{font-size:clamp(34px,4.5vw,52px);margin:8px 0 18px}
+#community .offer p{max-width:none;font-size:16px;line-height:1.8;margin-bottom:14px}
+#community .offer>p{margin-top:8px}
+@media(max-width:900px){
+ .brand{flex-basis:125px;width:125px}
+ .brand-logo{width:125px;height:42px;max-height:42px}
+ .nav{gap:10px}
+ .navlinks{gap:0}
+ .navlinks button{font-size:12px;padding:8px 7px}
+}
+@media(max-width:800px){
+ .brand{flex:0 1 150px;width:150px}
+ .brand-logo{width:150px;height:44px;max-height:44px}
+ .navlinks{flex:initial}
+ #content .cards{grid-template-columns:1fr}
+ #content .card{min-height:0}
+ #community .sectionhead{grid-template-columns:1fr;gap:10px;align-items:start}
+ #community .sectionhead>p{font-size:16px}
+ #community .offer{min-height:0;padding:28px 24px!important}
+}
+@media(max-width:520px){
+ .brand{flex-basis:125px;width:125px}
+ .brand-logo{width:125px;height:40px;max-height:40px}
+ #community .offer{padding:24px 18px!important}
+}
+
 </style>
 </head>
 <body>
 <header class="topbar"><div class="shell nav">
-<a class="brand" href="https://pettideology.com/" aria-label="PetTideology home"><img class="brand-logo" src="https://pettideology.com/wp-content/uploads/Icons-9-scaled.png" alt="" aria-hidden="true"><span class="brand-wordmark"><span class="brand-pet">Pet</span><span class="brand-tideology">Tideology</span><small>BECAUSE PETS DESERVE MORE</small></span></a>
+<a class="brand" href="https://pettideology.com/" aria-label="PetTideology home"><img class="brand-logo" src="https://pettideology.com/wp-content/uploads/Pet_Tideology_Logo_Standard_SVG.svg" alt="PetTideology" /></a>
 <button class="menu" id="menuBtn" aria-label="Toggle navigation" aria-expanded="false" aria-controls="navlinks">Menu ☰</button>
 <nav class="navlinks" id="navlinks" aria-label="Main navigation">
 <button class="active" data-target="home">Start</button><button data-target="start">Make my first video</button><button data-target="ideas">Content ideas</button><button data-target="content">How Content Works</button><button data-target="products">Your products</button><button data-target="program">The program</button><button data-target="community">Join Community</button><button data-target="faq">FAQs</button>

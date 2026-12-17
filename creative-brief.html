@@ -372,6 +372,30 @@ body{
   }
 }
 
+
+/* Creative Brief: quick-start creator guide */
+.creative-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px}
+.creative-card,.library-card{display:block;background:#eaf7f7;border:1px solid #cce8e9;border-radius:22px;padding:23px;box-shadow:0 6px 18px #087f9010}
+.creative-card h3,.library-card h3{color:#087f90;font-size:22px;margin:2px 0 10px}
+.creative-card p,.library-card p{color:#526b70;font-size:14px;line-height:1.65;margin:0 0 10px}
+.creative-card p strong{color:#26383d}
+.creative-card .format{background:#fff;border-radius:12px;padding:11px 13px;margin:12px 0}
+.creative-card .tag,.library-card .library-platform{background:#078b9a;color:#fff}
+.library-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.library-card{text-decoration:none;transition:transform .18s ease,box-shadow .18s ease}
+.library-card:hover{transform:translateY(-3px);box-shadow:0 12px 25px #087f9018}
+.library-platform{display:inline-block;font-size:10px;font-weight:950;letter-spacing:.12em;border-radius:999px;padding:5px 9px;margin-bottom:14px}
+.library-card h3{font-size:18px}
+.library-card p{min-height:68px}
+.library-link{font-size:13px;font-weight:900;color:#078b9a}
+.creative-offer{grid-template-columns:1fr 1fr}
+.creative-offer .offergrid{grid-template-columns:repeat(2,1fr)}
+.tag-reminder{margin-top:22px;padding:25px 28px;border:2px solid #078b9a;border-radius:22px;background:#eaf7f7}
+.tag-reminder h3{font-size:24px;color:#087f90;margin:4px 0 8px}
+.tag-reminder p{margin:0;color:#405d62}
+@media(max-width:900px){.library-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.creative-grid,.library-grid{grid-template-columns:1fr}.creative-offer{grid-template-columns:1fr}.library-card p{min-height:0}.tag-reminder{padding:21px}}
+
 </style>
 </head>
 <body>
@@ -379,101 +403,52 @@ body{
 <a class="brand" href="https://pettideology.com/" aria-label="PetTideology home"><img class="brand-logo" src="https://pettideology.com/wp-content/uploads/Pet_Tideology_Logo_Standard_SVG.svg" alt="PetTideology" /></a>
 <button class="menu" id="menuBtn" aria-label="Toggle navigation" aria-expanded="false" aria-controls="navlinks">Menu ☰</button>
 <nav class="navlinks" id="navlinks" aria-label="Main navigation">
-<button class="active" data-target="home">Start</button><button data-target="start">Make my first video</button><button data-target="ideas">Content ideas</button><button data-target="content">How Content Works</button><button data-target="products">Your products</button><button data-target="program">The program</button><button data-target="community">Join Community</button><button data-target="faq">FAQs</button>
+<button class="active" data-target="home">Start here</button><button data-target="start">Content ideas</button><button data-target="ideas">Inspiration library</button><button data-target="what-you-get">What's in it for you?</button>
 </nav></div></header>
 <main class="shell">
 <section id="home" class="hero">
-<div><span class="eyebrow">WELCOME TO THE PETTIDEOLOGY DOG COMMUNITY</span>
-<h1>Your dog's wellness.<br>Your story.</h1>
-<p class="lead">Bring your gifted PetTideology protocol into your real routine. Share what caring for your dog looks like in your own voice, with content your community will enjoy.</p>
-<div class="actions"><a class="btn primary" href="#start">Let's make your first video <span>→</span></a><a class="btn secondary" href="#products">Meet the protocols</a></div>
-<p class="small" style="margin-top:16px">Real dogs. Real routines. Honest creator experiences.</p></div>
-<div class="heroart hero-photo"><img src="https://pettideology.com/wp-content/uploads/Healthy-Aging-and-Longevity-Support-for-Dogs.webp" alt="A dog with its owner beside a PetTideology Longevity protocol" loading="eager"></div>
+<div><span class="eyebrow">PETTIDEOLOGY CREATIVE BRIEF</span>
+<h1>Make it quick.<br>Make it yours.</h1>
+<p class="lead">Your PetTideology package has arrived — and you can start creating right away. You don't need a week of product testing or a perfectly planned video. Show the product, bring your dog's personality into it, and share a simple moment in your own style.</p>
+<div class="actions"><a class="btn primary" href="#start">Explore content ideas <span>→</span></a><a class="btn secondary" href="#ideas">See content inspiration</a></div>
+<p class="small" style="margin-top:16px">No scripts. No pressure. Just a quick, creative introduction.</p></div>
+<div class="heroart hero-photo"><img src="https://pettideology.com/wp-content/uploads/Healthy-Aging-and-Longevity-Support-for-Dogs.webp" alt="A dog with its owner" loading="eager"></div>
 </section>
-<div class="stats">
-<div class="stat"><strong>$20</strong><span>Commission per eligible sale</span></div>
-<div class="stat"><strong>20%</strong><span>Your audience discount</span></div>
-<div class="stat"><strong>1–2</strong><span>Posts per month</span></div>
-</div>
 <section class="section" id="start">
-<div class="sectionhead"><div><span class="eyebrow">01 · Start here</span><h2>Make your first video</h2></div><p>No need for a perfect production. Your community follows you for your point of view. Keep it natural, useful, and true to your dog's routine.</p></div>
-<div class="steps">
-<div class="step"><span class="stepnum">STEP 01</span><div class="iconbubble">📦</div><h3>Unbox & explore</h3><p>Show the PetTideology product you received. Share what caught your attention and which wellness goal it is designed to support.</p></div>
-<div class="step"><span class="stepnum">STEP 02</span><div class="iconbubble">🐶</div><h3>Make it personal</h3><p>Introduce your dog and the everyday routine or wellness interest that made this protocol relevant to you.</p></div>
-<div class="step"><span class="stepnum">STEP 03</span><div class="iconbubble">🎥</div><h3>Show the routine</h3><p>Capture the product, serving directions, and how you incorporate it according to the label. Keep the experience honest.</p></div>
-<div class="step"><span class="stepnum">STEP 04</span><div class="iconbubble">📲</div><h3>Share & tag</h3><p>Post on your agreed social channel, tag PetTideology, and include your unique affiliate link or discount code so followers can shop.</p></div>
+<div class="sectionhead"><div><span class="eyebrow">01 · Make your first post</span><h2>Pick an idea. Make it yours.</h2></div><p>Choose one simple idea and create it in whatever format suits you. A Reel, TikTok, Story, photo carousel, or single image can all work. You can film it in a few minutes with your phone.</p></div>
+<div class="creative-grid">
+<article class="creative-card"><span class="tag">CONTENT IDEA 01</span><h3>Unboxing</h3><p class="format"><strong>Content type:</strong> Story · Reel · TikTok · Photo carousel · Static image</p><p><strong>Explanation & execution:</strong> Capture the package arriving, opening the box, and revealing your PetTideology product. Add a quick voiceover or text hook like “A little something for my dog's wellness routine.” Keep the shots natural and let your dog's reaction be part of it.</p></article>
+<article class="creative-card"><span class="tag">CONTENT IDEA 02</span><h3>Short film: The product reveal</h3><p class="format"><strong>Content type:</strong> Reel · TikTok · Story</p><p><strong>Explanation & execution:</strong> Set the tub in the foreground with your dog in the frame. Film your hand reaching for and opening the tub, then cut to your dog looking curious. Try a close-up, a wide shot, and one playful moment to create a mini story.</p></article>
+<article class="creative-card"><span class="tag">CONTENT IDEA 03</span><h3>Meet my dog's new routine</h3><p class="format"><strong>Content type:</strong> Reel · TikTok · Story · Photo carousel</p><p><strong>Explanation & execution:</strong> Introduce your dog and show where the product fits into your day. Film a few everyday clips — your dog waiting for breakfast, a walk, playtime, or a quiet moment — and include the product naturally. Keep it to the moments you can capture today.</p></article>
+<article class="creative-card"><span class="tag">CONTENT IDEA 04</span><h3>First look / first impression</h3><p class="format"><strong>Content type:</strong> Story · Reel · TikTok · Static image</p><p><strong>Explanation & execution:</strong> Show the packaging and share what caught your attention when you opened it. You can talk about the product's intended wellness focus using the information on its label or official product page. Keep it to an initial impression — no need to share results or claim you've tested it.</p></article>
+<article class="creative-card"><span class="tag">CONTENT IDEA 05</span><h3>POV: Dog-parent edition</h3><p class="format"><strong>Content type:</strong> Reel · TikTok · Story</p><p><strong>Explanation & execution:</strong> Use a relatable dog-parent moment as the hook — a curious sniff, a dog's dramatic stare, or your everyday routine. Add a short on-screen line such as “POV: you're always finding little ways to care for your best friend.” Bring the product into the scene naturally.</p></article>
+<article class="creative-card"><span class="tag">CONTENT IDEA 06</span><h3>Product close-up / aesthetic shots</h3><p class="format"><strong>Content type:</strong> Static image · Photo carousel · Story · Reel</p><p><strong>Explanation & execution:</strong> Capture clean shots of the tub, label, scoop, and product alongside your dog’s favorite spot or toys. Try natural light and a simple background. Add a short caption explaining which product you received and what it is designed to support.</p></article>
+<article class="creative-card"><span class="tag">CONTENT IDEA 07</span><h3>Dog's-eye view</h3><p class="format"><strong>Content type:</strong> Reel · TikTok · Story</p><p><strong>Explanation & execution:</strong> Film from your dog's level as they approach the product, follow you around, or settle into their usual spot. Use a playful text hook and a few quick cuts. The dog's personality is the content — the product can simply be part of the scene.</p></article>
+<article class="creative-card"><span class="tag">CONTENT IDEA 08</span><h3>Photo dump: A day with my dog</h3><p class="format"><strong>Content type:</strong> Static images · Photo carousel · Story</p><p><strong>Explanation & execution:</strong> Put together 3–5 casual photos from your day: your dog, their favorite activity, a close-up of the product, and a moment from your routine. Add a short caption to introduce your PetTideology product. No video editing needed.</p></article>
+<article class="creative-card"><span class="tag">CONTENT IDEA 09</span><h3>Creative trend / your own twist</h3><p class="format"><strong>Content type:</strong> Reel · TikTok · Story · Photo carousel</p><p><strong>Explanation & execution:</strong> Use a trending sound, transition, meme format, or storytelling style you already enjoy. Adapt it to your dog's personality and include the product in a way that feels natural. Your own twist matters more than copying a trend exactly.</p></article>
 </div>
-<div class="tip"><strong>Creator note:</strong> Talk about your own experience and the product's intended wellness support. Please don't claim that a supplement diagnoses, treats, cures, or prevents a disease, or promise specific results.</div>
+<div class="tip"><strong>Keep it honest:</strong> You can share an unboxing, product introduction, or first impression right away. Only talk about personal results after you've genuinely had time to observe them. Follow the product label and avoid claims that a supplement diagnoses, treats, cures, or prevents disease.</div>
 </section>
 <section class="section" id="ideas">
-<div class="sectionhead"><div><span class="eyebrow">02 · What to post</span><h2>Find your content angle</h2></div><p>Pick a hook that fits your dog's personality and your usual content style. You don't have to use every idea—choose the one that feels most natural.</p></div>
-<div class="card">
-<div class="idea"><label>Everyday routine</label><div><h3>"A little look at my dog's daily wellness routine"</h3><p>Film a morning or evening routine, with the product naturally included alongside your dog's regular care.</p></div></div>
-<div class="idea"><label>Product discovery</label><div><h3>"What I look for in a dog supplement"</h3><p>Share what matters to you when researching pet wellness products, such as ingredients, clear directions, and quality information.</p></div></div>
-<div class="idea"><label>Active dogs</label><div><h3>"Getting ready for another adventure together"</h3><p>Show walks, hikes, playtime, or training, and talk about why supporting your dog's everyday wellness matters to you.</p></div></div>
-<div class="idea"><label>Senior dogs</label><div><h3>"The little things I do for my senior pup"</h3><p>Share the routines and thoughtful care that help you make the most of everyday moments with an older dog.</p></div></div>
-<div class="idea"><label>First impressions</label><div><h3>"Trying a new addition to our dog's routine"</h3><p>Unbox the product, explain the protocol you received, and share your honest first impressions without implying results you haven't observed.</p></div></div>
-<div class="idea"><label>Educational</label><div><h3>"Getting curious about peptide-based pet wellness"</h3><p>Introduce the idea of targeted protocols using only information supplied in the official product materials. Keep scientific explanations accurate and simple.</p></div></div>
+<div class="sectionhead"><div><span class="eyebrow">02 · Save some inspiration</span><h2>Content inspiration library</h2></div><p>See how other creators use hooks, trends, and simple filming styles. These links open live Instagram and TikTok searches so you can explore real examples, find formats you like, and recreate the idea in your own voice.</p></div>
+<div class="library-grid">
+<a class="library-card" href="https://www.instagram.com/explore/tags/dogunboxing/" target="_blank" rel="noopener"><span class="library-platform">INSTAGRAM</span><h3>Pet unboxing & product reveals</h3><p>Package reveals, first looks, close-ups, and natural reactions.</p><span class="library-link">Explore examples ↗</span></a>
+<a class="library-card" href="https://www.tiktok.com/search?q=dog%20product%20unboxing" target="_blank" rel="noopener"><span class="library-platform">TIKTOK</span><h3>Quick unboxing hooks</h3><p>Fast openings, text hooks, voiceovers, and satisfying product shots.</p><span class="library-link">Explore examples ↗</span></a>
+<a class="library-card" href="https://www.instagram.com/explore/tags/dogdayinmylife/" target="_blank" rel="noopener"><span class="library-platform">INSTAGRAM</span><h3>Day in my dog's life</h3><p>Routine-based storytelling and everyday dog-parent moments.</p><span class="library-link">Explore examples ↗</span></a>
+<a class="library-card" href="https://www.tiktok.com/search?q=day%20in%20the%20life%20of%20my%20dog" target="_blank" rel="noopener"><span class="library-platform">TIKTOK</span><h3>POV & mini story formats</h3><p>Relatable POVs, funny moments, and short-form storytelling.</p><span class="library-link">Explore examples ↗</span></a>
+<a class="library-card" href="https://www.instagram.com/explore/tags/dogmom/" target="_blank" rel="noopener"><span class="library-platform">INSTAGRAM</span><h3>Dog-parent lifestyle content</h3><p>Personal hooks, photo dumps, routines, and community-led angles.</p><span class="library-link">Explore examples ↗</span></a>
+<a class="library-card" href="https://www.tiktok.com/search?q=dog%20routine%20aesthetic" target="_blank" rel="noopener"><span class="library-platform">TIKTOK</span><h3>Aesthetic product & routine shots</h3><p>Simple transitions, close-ups, natural light, and visual storytelling.</p><span class="library-link">Explore examples ↗</span></a>
+<a class="library-card" href="https://www.instagram.com/explore/tags/dogsoftiktok/" target="_blank" rel="noopener"><span class="library-platform">INSTAGRAM</span><h3>Dog reactions & personality</h3><p>Let your dog's expressions, habits, and personality lead the post.</p><span class="library-link">Explore examples ↗</span></a>
+<a class="library-card" href="https://www.tiktok.com/search?q=pet%20brand%20ugc%20ideas" target="_blank" rel="noopener"><span class="library-platform">TIKTOK</span><h3>UGC hooks & creator angles</h3><p>Creator-style product introductions, hooks, and easy-to-recreate concepts.</p><span class="library-link">Explore examples ↗</span></a>
 </div>
-<div class="tip"><strong>Easy video framework:</strong> Hook → your dog's context → introduce the protocol → show the routine → share your honest takeaway → invite viewers to explore with your 20% discount.</div>
+<div class="tip"><strong>How to use this library:</strong> Notice the opening hook, first 2–3 shots, text on screen, and overall angle. Save what catches your eye, then recreate the structure with your own dog, personality, and filming style. The goal is inspiration — not a copy.</div>
 </section>
-<section class="section" id="content">
-<div class="sectionhead"><div><span class="eyebrow">03 · Content strategy</span><h2>How Content Works</h2></div><p>Here's how your content can work together to reach new people, build interest, and help turn that interest into sales.</p></div>
-<div class="cards">
-<div class="card"><div class="iconbubble">🎬</div><h3>Feed posts and Reels help you reach new people</h3><p>Show how PetTideology fits into your dog's wellness routine and what makes it worth exploring.</p></div>
-<div class="card"><div class="iconbubble">📲</div><h3>Stories with your affiliate link help drive sales</h3><p>Follow up with your experience, answer questions, and give interested viewers a direct link to shop.</p></div>
-<div class="card"><div class="iconbubble">🔗</div><h3>Add your affiliate link to your bio</h3><p>Keeping your link in your bio makes it easy for people who discover your feed posts to find and shop through your link.</p></div>
+<section class="section" id="what-you-get">
+<div class="offer creative-offer">
+<div><span class="eyebrow" style="color:#bcebed">03 · What's in it for you?</span><h2>Share a post. Unlock more.</h2><p>Sharing a post gives you the ticket to join our affiliate program, where you'll earn a flat $20 commission per sale, your audience gets 20% off, and you'll receive free monthly product resupplies — along with more incentives as we grow!</p></div>
+<div class="offergrid"><div class="offerbox"><strong>$20</strong><span>Flat commission per sale</span></div><div class="offerbox"><strong>20%</strong><span>Off for your audience</span></div><div class="offerbox"><strong>FREE</strong><span>Monthly product resupplies</span></div><div class="offerbox"><strong>MORE</strong><span>Incentives as we grow</span></div></div>
 </div>
-</section>
-<section class="section" id="products">
-<div class="sectionhead"><div><span class="eyebrow">04 · Your products</span><h2>Get to know the protocols</h2></div><p>PetTideology organizes its range around different canine wellness goals. Your gifted product and content focus should match the protocol you were sent.</p></div>
-<div class="productgrid">
-<a class="product product-link" href="https://pettideology.com/product/calm/" target="_blank" rel="noopener"><div class="producttop"><img src="https://pettideology.com/wp-content/uploads/Pet_Tideology_Calm_Front-768x768.webp" alt="PetTideology Calm protocol jar" loading="lazy"></div><div class="productbody"><small>Calm</small><h3>Calm Protocol <span aria-hidden="true">↗</span></h3><p>Designed to support relaxation and a balanced response to everyday stressors.</p></div></a>
-<a class="product product-link" href="https://pettideology.com/product/energy/" target="_blank" rel="noopener"><div class="producttop"><img src="https://pettideology.com/wp-content/uploads/Pet-Tideology_Energy_Front-768x768.webp" alt="PetTideology Energy protocol jar" loading="lazy"></div><div class="productbody"><small>Vitality</small><h3>Energy Protocol <span aria-hidden="true">↗</span></h3><p>Designed to support energy, vitality, and active everyday routines.</p></div></a>
-<a class="product product-link" href="https://pettideology.com/product/immunity/" target="_blank" rel="noopener"><div class="producttop"><img src="https://pettideology.com/wp-content/uploads/Pet_Tideology_Immunity_Front-300x300.webp" alt="PetTideology Immunity protocol jar" loading="lazy"></div><div class="productbody"><small>Resilience</small><h3>Immunity Protocol <span aria-hidden="true">↗</span></h3><p>Designed to support immune balance and gut wellness.</p></div></a>
-<a class="product product-link" href="https://pettideology.com/product/injury-repair/" target="_blank" rel="noopener"><div class="producttop"><img src="https://pettideology.com/wp-content/uploads/Pet_Tideology_Injury_Repair_Front-300x300.webp" alt="PetTideology Injury Repair protocol jar" loading="lazy"></div><div class="productbody"><small>Mobility</small><h3>Injury Repair Protocol <span aria-hidden="true">↗</span></h3><p>Designed to support mobility, tissue wellness, and recovery-related needs.</p></div></a>
-<a class="product product-link" href="https://pettideology.com/product/internal-health/" target="_blank" rel="noopener"><div class="producttop"><img src="https://pettideology.com/wp-content/uploads/Pet_Tideology_Internal_Health_Front-768x768.webp" alt="PetTideology Internal Health protocol jar" loading="lazy"></div><div class="productbody"><small>Internal wellness</small><h3>Internal Health Protocol <span aria-hidden="true">↗</span></h3><p>Designed to support foundational internal wellness and metabolic balance.</p></div></a>
-<a class="product product-link" href="https://pettideology.com/product/longevity/" target="_blank" rel="noopener"><div class="producttop"><img src="https://pettideology.com/wp-content/uploads/Pet_Tideology_Internal_Health-768x768.webp" alt="PetTideology Longevity protocol jar" loading="lazy"></div><div class="productbody"><small>Healthy aging</small><h3>Longevity Protocol <span aria-hidden="true">↗</span></h3><p>Designed to support healthy aging and long-term vitality.</p></div></a>
-</div>
-<p class="small" style="margin-top:16px">Always follow the product label for serving instructions and suitability. If your dog has a health condition or takes medication, check with your veterinarian before introducing a supplement.</p>
-</section>
-<section class="section" id="program">
-<div class="offer commission-offer">
-<div><span class="eyebrow" style="color:var(--lime)">05 · The program</span><h2>Good things are better shared.</h2><p>Share PetTideology with your community and earn commission when your audience shops through your unique affiliate link. Your followers receive a discount, too.</p><a class="btn secondary" href="https://pettideology.com/" target="_blank" rel="noopener">Explore PetTideology ↗</a></div>
-<div class="offergrid"><div class="offerbox"><strong>$20</strong><span>Commission per eligible sale</span></div><div class="offerbox"><strong>20%</strong><span>Discount for your audience</span></div></div>
-</div>
-<div style="height:24px"></div>
-<div class="cards">
-<div class="card"><div class="iconbubble">🔗</div><h3>Your affiliate link</h3><p>Use your unique tracking link when sharing PetTideology. It helps attribute eligible purchases to your creator account.</p></div>
-<div class="card"><div class="iconbubble">💚</div><h3>Your community offer</h3><p>Share the 20% discount with your audience and make the offer easy to find in your caption, story, or bio link.</p></div>
-<div class="card"><div class="iconbubble">📅</div><h3>Stay connected</h3><p>Aim for 1–2 thoughtful posts per month and keep your affiliate details handy for future content opportunities.</p></div>
-</div>
-<div class="section" style="padding-bottom:0;border:0">
-<div class="sectionhead"><div><span class="eyebrow">After you post</span><h2>What's next?</h2></div><p>Once your content is live, help the team find it and make sure your affiliate details are in place.</p></div>
-<div class="steps">
-<div class="step"><span class="stepnum">01</span><h3>Send your post</h3><p>Share the live URL with the PetTideology team or submit it through your creator platform.</p></div>
-<div class="step"><span class="stepnum">02</span><h3>Check your link</h3><p>Make sure your unique affiliate link is working and your audience discount is visible at checkout.</p></div>
-<div class="step"><span class="stepnum">03</span><h3>Track activity</h3><p>Use your affiliate dashboard to review eligible clicks, orders, and commission activity.</p></div>
-<div class="step"><span class="stepnum">04</span><h3>Keep sharing</h3><p>Continue creating authentic content that fits your dog's routine and your community's interests.</p></div>
-</div>
-</div>
-</section>
-<section class="section" id="community">
-<div class="sectionhead"><div><span class="eyebrow">06 · Grow your community</span><h2>Join pet-parent communities</h2></div><p>A simple way to meet more people who care about their dogs and help more pet parents discover PetTideology.</p></div>
-<div class="offer" style="background:var(--sage);color:var(--ink)">
-<div><span class="eyebrow">Your next little idea 🐾</span><h2 style="color:var(--ink)">Find your people.</h2><p style="color:var(--muted)">You could join a few dog-parent communities, pet wellness groups, or breed-specific groups on Facebook and other social platforms. Look for groups where people share advice, ask questions, and connect over life with their dogs.</p><p style="color:var(--muted)">When it feels relevant and welcome, share your experience with PetTideology and include your affiliate link so interested pet parents can learn more and shop through your link.</p></div>
-<p style="color:var(--muted)">Check each group’s rules before sharing links, avoid posting the same message everywhere, and be transparent that your link is an affiliate link. Focus on being helpful and sharing your genuine experience first.</p>
-</div>
-
-</section>
-<section class="section faq" id="faq">
-<div class="sectionhead"><div><span class="eyebrow">A few helpful details</span><h2>Creator FAQs</h2></div><p>Quick answers to help you get started. For account-specific details, check your affiliate platform or contact your PetTideology campaign contact.</p></div>
-<details><summary>What does my audience receive?</summary><p>Your audience receives 20% off through your unique affiliate link or approved discount code, subject to the offer terms configured for the campaign.</p></details>
-<details><summary>How much commission do I earn?</summary><p>The creator offer is $20 commission per eligible sale attributed to your affiliate link, subject to the affiliate program's terms and adjustments for cancellations, refunds, or other exclusions.</p></details>
-<details><summary>How often should I post?</summary><p>The suggested cadence is 1–2 posts per month. Follow any specific deliverables agreed with the PetTideology team for your campaign.</p></details>
-<details><summary>Which product should I feature?</summary><p>Focus on the protocol you received and the wellness area it is designed to support. Refer to the official product page and label for accurate descriptions.</p></details>
-<details><summary>Can I talk about results?</summary><p>You can share your genuine personal experience, but do not guarantee outcomes or make disease-treatment, prevention, or cure claims. Results can vary, and supplement content should not replace veterinary advice.</p></details>
-<details><summary>Where can I learn more about the brand?</summary><p>Visit <a href="https://pettideology.com/" target="_blank" rel="noopener">pettideology.com</a> for current product information, ingredient details, and brand updates.</p></details>
+<div class="tag-reminder"><span class="tag">IMPORTANT NOTE</span><h3>Tag @pettideology when you post!</h3><p>Tag <strong>@pettideology</strong> on Instagram or TikTok so we can find your content, reshare it, and support your post. We don't want to miss it!</p></div>
 </section>
 </main>
 
@@ -481,7 +456,7 @@ body{
 const buttons=[...document.querySelectorAll('.navlinks button')];
 buttons.forEach(b=>b.addEventListener('click',()=>{document.getElementById(b.dataset.target)?.scrollIntoView({behavior:window.matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'});buttons.forEach(x=>x.classList.toggle('active',x===b));document.getElementById('navlinks').classList.remove('open');document.getElementById('menuBtn').setAttribute('aria-expanded','false')}));
 document.getElementById('menuBtn').addEventListener('click',()=>{const nav=document.getElementById('navlinks');const open=nav.classList.toggle('open');document.getElementById('menuBtn').setAttribute('aria-expanded',String(open))});
-const sections=['home','start','ideas','content','products','program','community','faq'];
+const sections=['home','start','ideas','what-you-get'];
 const observer=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){buttons.forEach(b=>b.classList.toggle('active',b.dataset.target===e.target.id))}}),{rootMargin:'-30% 0px -60% 0px'});
 sections.forEach(id=>{const el=document.getElementById(id);if(el)observer.observe(el)});
 </script>
